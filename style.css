@@ -1,4 +1,4 @@
-/* ─── NEON RUNNER · CSS ─── */
+/*NEON RUNNER·CSS*/
 :root {
   --bg: #07080f; --green: #00ff88; --cyan: #00cfff; --pink: #ff3e7f;
   --dim: rgba(255,255,255,0.35); --panel-bg: rgba(7,8,15,0.88);
@@ -9,14 +9,14 @@ body { background: var(--bg); color: var(--green); font-family: 'Courier New', m
 #app { position: relative; width: 100vw; height: 100dvh; }
 canvas { display: block; width: 100%; height: 100%; }
 
-/* ── HUD ── */
+/*HUD*/
 .hud { position: absolute; top: 24px; left: 32px; display: flex; gap: 32px; pointer-events: none; }
 .hud-item { display: flex; align-items: baseline; gap: 8px; padding: 8px 16px; border: 1px solid var(--border); border-radius: 4px; background: var(--panel-bg); backdrop-filter: blur(8px); letter-spacing: 1px; }
 .hud-label { font-size: 10px; color: var(--dim); text-transform: uppercase; }
 .hud-value { font-size: 20px; font-weight: 700; color: var(--green); }
 .hud-unit  { font-size: 10px; color: var(--dim); }
 
-/* ── OVERLAYS ── */
+/*OVERLAYS*/
 .overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(7,8,15,0.7); backdrop-filter: blur(12px); z-index: 10; }
 .panel { text-align: center; padding: 48px 64px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel-bg); max-width: 420px; width: 90%; }
 h1 { font-size: clamp(28px,6vw,48px); letter-spacing: 6px; color: var(--green); text-shadow: 0 0 24px var(--green); margin-bottom: 8px; }
@@ -27,13 +27,13 @@ kbd { display: inline-block; padding: 6px 12px; border: 1px solid var(--cyan); b
 .cta { font-size: 12px; color: var(--dim); animation: blink 2s ease-in-out infinite; letter-spacing: 1px; margin-top: 8px; }
 @keyframes blink { 0%,100%{opacity:.5} 50%{opacity:1} }
 
-/* ── STATS ── */
+/*STATS*/
 .stats { margin: 24px 0 32px; }
 .stat { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; letter-spacing: 1px; gap: 40px; }
 .stat span { color: var(--dim); }
 .stat strong { color: var(--green); }
 
-/* ── BUTTON ── */
+/*BUTTON*/
 button { padding: 12px 36px; border: 1px solid var(--cyan); border-radius: 4px; background: rgba(0,207,255,0.1); color: var(--cyan); font-family: inherit; font-size: 14px; font-weight: 700; letter-spacing: 3px; cursor: pointer; transition: background 0.2s, box-shadow 0.2s; }
 button:hover { background: rgba(0,207,255,0.2); box-shadow: 0 0 20px rgba(0,207,255,0.3); }
 

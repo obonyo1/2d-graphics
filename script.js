@@ -16,7 +16,7 @@ resize();
 
 const state = { running:false, over:false, score:0, cleared:0, time:0, speed:5 };
 
-// --- APPLICATION STAGE: player physics & input ---
+//APPLICATION STAGE: player physics & input
 class Player {
   constructor() { this.reset(); }
 
@@ -53,7 +53,7 @@ class Player {
   }
 }
 
-// --- APPLICATION STAGE: car obstacle, moves right-to-left ---
+//APPLICATION STAGE: car obstacle, moves right-to-left
 class Car {
   constructor() {
     this.x = canvas.width + 80;
@@ -158,7 +158,7 @@ function buildWorld() {
     buildings.push(new Building(x));
 }
 
-// --- APPLICATION STAGE: main update loop ---
+//APPLICATION STAGE: main update loop which handles physics, input, and game logic
 function update() {
   if (!state.running || state.over) return;
 
@@ -197,7 +197,7 @@ function update() {
   }
 }
 
-// --- RASTERIZATION STAGE: draw frame ---
+//RASTERIZATION STAGE: draw frame
 function render() {
   const grad = ctx.createLinearGradient(0, 0, 0, canvas.height);
   grad.addColorStop(0, '#07080f'); grad.addColorStop(1, '#0d0820');
@@ -230,7 +230,7 @@ function render() {
   for (const p of particles) p.render();
 }
 
-// --- GEOMETRY + RASTERIZATION: human silhouette with animated limbs ---
+//GEOMETRY + RASTERIZATION: human silhouette
 function drawHuman() {
   const px = player.x, py = player.y, a = player.legAngle;
 
@@ -255,7 +255,7 @@ function drawHuman() {
   ctx.fillRect(-8, 0, 16, 22);    // RASTERIZATION
   ctx.restore();
 
-  // Arms — opposite phase to legs
+  // Arms, opposite phase to legs
   [[-a * 0.7, px + 8], [a * 0.7, px + 8]].forEach(([angle, x]) => {
     ctx.save();
     ctx.translate(x, py + 22); ctx.rotate(angle); // GEOMETRY: shoulder pivot + swing
