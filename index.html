@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="canvas"></canvas>
+
+    <div class="hud">
+      <div class="hud-item"><span class="hud-label">DIST</span><span class="hud-value" id="score">0</span><span class="hud-unit">m</span></div>
+      <div class="hud-item"><span class="hud-label">DODGED</span><span class="hud-value" id="cleared">0</span></div>
+    </div>
+
+    <div id="startScreen" class="overlay">
+      <div class="panel">
+        <h1>NEON RUNNER</h1>
+        <p class="sub">Graphics Pipeline · HTML5 Canvas</p>
+        <div class="keys">
+          <div class="key-item"><kbd>SPACE</kbd><span>Jump</span></div>
+          <div class="key-item"><kbd>R</kbd><span>Restart</span></div>
+        </div>
+        <p class="cta">Press <kbd>SPACE</kbd> to start</p>
+      </div>
+    </div>
+
+    <div id="deathScreen" class="overlay" style="display:none">
+      <div class="panel">
+        <h1>GAME OVER</h1>
+        <div class="stats">
+          <div class="stat"><span>Distance</span><strong id="finalDist">0 m</strong></div>
+          <div class="stat"><span>Cars Dodged</span><strong id="finalCleared">0</strong></div>
+        </div>
+        <button id="restartBtn">RESTART</button>
+        <p class="cta">or press <kbd>R</kbd></p>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
